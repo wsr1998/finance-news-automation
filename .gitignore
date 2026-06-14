@@ -1,0 +1,8 @@
+.DS_Store
+finance-news/.venv/
+finance-news/data/
+finance-news/logs/
+finance-news/__pycache__/
+**/__pycache__/
+*.pyc
+.env

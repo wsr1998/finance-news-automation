@@ -1,0 +1,33 @@
+# 财经资讯 RSS 源配置（可自由增删）
+# category: global | cn
+
+sources:
+  - name: Reuters Business
+    url: https://feeds.reuters.com/reuters/businessNews
+    category: global
+    lang: en
+
+  - name: Yahoo Finance
+    url: https://finance.yahoo.com/news/rssindex
+    category: global
+    lang: en
+
+  - name: BBC Business
+    url: https://feeds.bbci.co.uk/news/business/rss.xml
+    category: global
+    lang: en
+
+  - name: 新华网财经
+    url: http://www.xinhuanet.com/fortune/news_fortune.xml
+    category: cn
+    lang: zh
+
+  - name: 人民网财经
+    url: http://www.people.com.cn/rss/finance.xml
+    category: cn
+    lang: zh
+
+settings:
+  max_items_per_source: 15
+  request_timeout_sec: 15
+  user_agent: "FinanceNewsBot/1.0 (personal research)"
